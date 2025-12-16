@@ -66,17 +66,17 @@ Do not commit `.env` to version control.
 ## Running locally
 
 1. Start the server
-
+```
 	cd server
 	npm start
-
+```
 	The server listens on `PORT` (default 5000).
 
 2. Start the client
-
+```
 	cd ../client
 	npm run dev
-
+```
 	Vite will serve the frontend (default: http://localhost:5173/).
 
 3. Use the app by visiting the Vite URL and pasting a note to summarize.
